@@ -1,0 +1,20 @@
+    Finished `release` profile [optimized] target(s) in 0.76s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.44s
+     Running unittests src/lib.rs (/home/nitin/work/captable_shield/anchor/captable_shield/target/debug/deps/captable_shield-747b4ba03a59fcfe)
+Deploying cluster: https://api.devnet.solana.com
+Upgrade authority: /home/nitin/.config/solana/id.json
+Deploying program "captable_shield"...
+Program path: /home/nitin/work/captable_shield/anchor/captable_shield/target/deploy/captable_shield.so...
+Program Id: 2sJGFHxAhWvknzYcjVcNxz3AhNDzHP3XCuiTyE6Yh8pb
+
+Signature: 4RPwwgTdzHmWGtzdMw5LGe5DPLMXiRU8rsWTAdTg1joEV3aJ9DgVVQ3qkGTi2YTBNc3M6wghctYo2tFcqAGzpqpP
+
+Deploy success
+
+Found a 'test' script in the Anchor.toml. Running it as a test suite!
+
+Running test suite: "/home/nitin/work/captable_shield/anchor/captable_shield/Anchor.toml"
+
+ ERR_PNPM_NO_SCRIPT  Missing script: ts-mocha
+
+Command "ts-mocha" not found.
